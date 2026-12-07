@@ -122,3 +122,18 @@ Myoelectric-Prosthetic-Arm/
 ## Disclaimer
 
 This project is an academic prototype developed for educational and demonstration purposes. It is not a clinically validated or certified medical prosthetic device and is not intended for direct medical use.
+
+## Project Resources
+
+Explore the different project files and documentation:
+
+- [Source Code](./Source_Code/) – ESP32 Arduino program.
+- [Circuit Diagrams](./Circuit_Diagrams/) – Hardware circuit documentation.
+- [3D Design](./3D_Design/) – Prosthetic arm modelling and design files.
+- [Hardware Images](./Hardware_Images/) – Hardware components and prototype photographs.
+- [Project Report](./Project_Report/) – Detailed project documentation.
+- [Working Demonstration](./Working_Demo/) – Prototype working video.
+
+## Project Repository
+
+This repository documents the design, development and implementation of an EMG-controlled prosthetic arm prototype.
